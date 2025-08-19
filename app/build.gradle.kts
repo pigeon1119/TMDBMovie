@@ -2,9 +2,10 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
-//    alias(libs.plugins.android.hilt)
-//    alias(libs.plugins.devtools.ksp)
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.android.hilt)
+    alias(libs.plugins.devtools.ksp)
+
 }
 
 android {
@@ -53,8 +54,8 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
     //hilt依赖
-//    implementation(libs.hilt.android)
-//    implementation(libs.hilt.compiler.ksp)
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler.ksp)
     //coil
     implementation(libs.coil.compose)
    //coroutines
